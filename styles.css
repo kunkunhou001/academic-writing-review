@@ -10,3 +10,23 @@ section{max-width:850px} .expanded{margin:16px 0;padding:14px 16px;border:1px so
 .feedback{font-weight:400}.feedback li{margin:8px 0}.evidence{display:block;margin-top:14px;padding:12px;background:var(--panel);border-left:3px solid var(--accent);font-size:15px}.evidence span{display:block;margin-top:8px}
 
 .question-translation{margin-top:16px;padding:16px;border:1px solid var(--border);border-radius:10px}.question-translation p{margin:8px 0}.question-translation li{margin:12px 0}.toolbar{flex-wrap:wrap}.toolbar select{max-width:100%}#quizcount{margin:12px 0}
+
+/* Explanations pair each Chinese passage with its English counterpart. */
+.lesson-intro{margin:24px 0;padding:20px;background:var(--soft);border-radius:10px}
+.lesson-intro h3,.lesson-step h3,.lesson-examples>h3,.lesson-exam h3{font-size:20px;line-height:1.5;margin:0 0 14px}
+.lesson-intro h3>span,.lesson-examples>h3>span,.lesson-exam h3>span{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:4px}
+.lesson-zh{line-height:1.95;margin:12px 0;max-width:76ch}
+.lesson-en{font-size:15px;line-height:1.8;color:var(--muted);margin:10px 0 0;max-width:90ch}
+.lesson-step{margin:26px 0;padding-top:24px;border-top:1px solid var(--border)}
+.step-number{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:var(--soft);color:var(--accent);font-size:15px;margin-right:10px}
+.step-title-en{display:block;margin:5px 0 0 37px;font-weight:400;font-size:15px;color:var(--muted)}
+.lesson-examples{margin:30px 0}.worked-example{border:1px solid var(--border);border-radius:12px;padding:22px;background:var(--bg);margin:16px 0}
+.worked-example h4{margin:0;font-size:18px}.worked-example h4>span{display:block;font-size:14px;font-weight:400;color:var(--muted);margin-top:5px}
+.example-line{padding:14px 18px;margin:14px 0;background:var(--panel);border-left:3px solid var(--accent);border-radius:0 6px 6px 0}
+.example-line b{font-size:14px;color:var(--accent)}.example-line b span{font-weight:400;margin-left:8px}.example-line p{margin:7px 0;white-space:pre-line;overflow-wrap:anywhere}.example-line .example-en{font-size:17px;line-height:1.8}
+.example-reason{padding-top:16px;border-top:1px dashed var(--border)}.lesson-exam{margin:26px 0;padding:20px;border-left:3px solid #bd8737;background:var(--bg)}
+.section-actions{margin:20px 0 10px}.study-card{scroll-margin-top:100px}.source-quotes{margin-top:24px;border-top:1px solid var(--border);padding-top:10px}
+.recall summary,.source-quotes summary{cursor:pointer;color:var(--accent);font-weight:600}.recall details[open]{border-top:1px dashed var(--border);margin-top:18px;padding-top:8px}
+@media(max-width:600px){.lesson-intro,.worked-example,.lesson-exam{padding:15px}.lesson-step h3{font-size:18px}.lesson-en{font-size:14px}.step-title-en{margin-left:0}.study-card{scroll-margin-top:155px}.example-line{padding:12px}}
+
+.sentence-parts{overflow-x:auto;margin:20px 0}.sentence-parts table{min-width:530px;font-size:15px}.sentence-parts td span{display:block;font-size:13px;color:var(--muted);margin-top:5px}.sentence-parts th{background:var(--soft)}
